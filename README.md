@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-# EMA-attention-module
 
- 
 # Results 
 
 ## Training on DOTAv1.0, HRSC2016 and AITOD for 300 epochs.
@@ -23,4 +20,4 @@
 ```
 =======
 # DSFF-Net
->>>>>>> 6482019ba3e66bb67481da534ad8d1b5cdff6a51
+
